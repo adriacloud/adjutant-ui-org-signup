@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "adjutant-ui-org-signup"
+version = "0.1.0"
+description = "Horizon signup form plugin for adjutant-ui capturing user and organization details."
+authors = [
+  { name="Adria Cloud Services", email="contact@adria-cloud.com" },
+]
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11"
+dependencies = [
+    "adjutant-ui",
+]
+
+[project.urls]
+"Homepage" = "https://github.com/adriacloud/adjutant-ui-org-signup"
+"Bug Tracker" = "https://github.com/adriacloud/adjutant-ui-org-signup/issues"
+
+[tool.setuptools.packages.find]
+include = ["adjutant_ui_org_signup", "adjutant_ui_org_signup.*"]
